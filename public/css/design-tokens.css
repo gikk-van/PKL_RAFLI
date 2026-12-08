@@ -1,0 +1,31 @@
+:root {
+    /* Professional Neutral & Corporate Palette */
+    --color-white: #ffffff;
+    --color-text: #1e293b;
+    --color-muted: #64748b;
+    
+    /* Primary Accent: Professional Corporate Blue / Navy */
+    --primary-start: #1e40af;
+    --primary-mid: #2563eb;
+    --primary-end: #1d4ed8;
+    --primary-bg-subtle: #f8fafc;
+    --primary-border: #e2e8f0;
+    
+    --accent: #2563eb;
+    --muted-on-gradient: #ffffff;
+
+    /* Outline / borders */
+    --outline-border: #e2e8f0;
+    --outline-hover: #f8fafc;
+
+    /* Minimal Shadows */
+    --shadow-card: 0 1px 3px 0 rgba(15, 23, 42, 0.08), 0 1px 2px -1px rgba(15, 23, 42, 0.04);
+    --shadow-card-alt: 0 2px 4px 0 rgba(15, 23, 42, 0.06);
+    --shadow-subtle: 0 1px 2px 0 rgba(15, 23, 42, 0.04);
+
+    /* Typography */
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+}

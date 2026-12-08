@@ -1,0 +1,23 @@
+:root {
+    /* Colors */
+    --color-white: #ffffff;
+    --color-text: #374151;
+    --primary-start: #7c3aed; /* purple */
+    --primary-mid: #ec4899; /* pink */
+    --primary-end: #ef4444; /* red */
+    --accent: var(--primary-end);
+    --muted-on-gradient: rgba(255, 255, 255, 0.95);
+
+    /* Outline / borders */
+    --outline-border: rgba(15, 23, 42, 0.12);
+    --outline-hover: #f8fafc;
+
+    /* Shadows */
+    --shadow-card: 0 10px 30px rgba(124, 58, 237, 0.12);
+    --shadow-card-alt: 0 10px 30px rgba(239, 68, 68, 0.1);
+    --shadow-subtle: 0 6px 18px rgba(2, 6, 23, 0.04);
+
+    /* Typography */
+    --fw-regular: 400;
+    --fw-semibold: 600;
+}
